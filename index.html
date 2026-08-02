@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>肉ガチャ</title>
+
+<!-- ★高級フォント追加 -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stage">
+
+  <img src="gacha.png" id="scene1" class="scene show">
+  <img src="gacha-1.png" id="scene2" class="scene">
+  <img src="gacha-2.png" id="scene3" class="scene">
+  <img src="gacha-3.png" id="scene4" class="scene">
+
+  <div id="flash"></div>
+  <div id="white"></div>
+
+  <div id="scene5" class="scene">
+    <img src="meat.png" class="meat">
+    <div id="result"></div>
+  </div>
+
+  <button id="btn"><span class="gold-text">あなたの肉運は</span></button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
